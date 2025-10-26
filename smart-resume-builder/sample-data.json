@@ -1,0 +1,65 @@
+{
+  "personalInfo": {
+    "fullName": "John Doe",
+    "email": "john.doe@email.com",
+    "phone": "+1 (555) 123-4567",
+    "location": "San Francisco, CA",
+    "linkedin": "linkedin.com/in/johndoe",
+    "website": "johndoe.dev",
+    "summary": "Experienced Full Stack Developer with 5+ years of expertise in React, Node.js, and cloud technologies. Passionate about creating scalable web applications and leading development teams to deliver high-quality software solutions."
+  },
+  "experience": [
+    {
+      "company": "Tech Solutions Inc.",
+      "position": "Senior Full Stack Developer",
+      "startDate": "2022-01",
+      "endDate": "",
+      "current": true,
+      "description": "• Led development of 3 major web applications serving 10,000+ users\n• Implemented microservices architecture reducing system downtime by 40%\n• Mentored 5 junior developers and conducted code reviews\n• Collaborated with product team to define technical requirements"
+    },
+    {
+      "company": "StartupXYZ",
+      "position": "Full Stack Developer",
+      "startDate": "2020-03",
+      "endDate": "2021-12",
+      "current": false,
+      "description": "• Built responsive web applications using React and Node.js\n• Integrated third-party APIs and payment systems\n• Optimized database queries improving performance by 60%\n• Participated in agile development processes and sprint planning"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "Bachelor of Science",
+      "field": "Computer Science",
+      "startDate": "2016-08",
+      "endDate": "2020-05",
+      "gpa": "3.8"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Python",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS",
+    "Docker",
+    "Git",
+    "Agile/Scrum"
+  ],
+  "projects": [
+    {
+      "name": "E-commerce Platform",
+      "description": "Built a full-stack e-commerce platform with React frontend, Node.js backend, and MongoDB database. Features include user authentication, payment processing, and admin dashboard.",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe API", "JWT"],
+      "link": "https://github.com/johndoe/ecommerce-platform"
+    },
+    {
+      "name": "Task Management App",
+      "description": "Developed a collaborative task management application with real-time updates using Socket.io. Implemented drag-and-drop functionality and team collaboration features.",
+      "technologies": ["React", "Express.js", "Socket.io", "PostgreSQL"],
+      "link": "https://github.com/johndoe/task-manager"
+    }
+  ]
+}
